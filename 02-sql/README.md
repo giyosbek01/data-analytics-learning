@@ -1,167 +1,150 @@
-# Python for Data Analytics
+# 🗄️ SQL Learning | Изучение SQL | SQL o‘rganish
 
-## 🇺🇿 O‘zbek tilida
+## 🇺🇿 O‘ZBEK TILIDA
 
-### Python haqida
+### 1. Loyiha haqida
+Ushbu bo‘limda SQL (Structured Query Language) va ma'lumotlar bazalari bilan ishlash bo‘yicha nazariy bilimlar, amaliy mashqlar va mustaqil loyihalar joylashtiriladi.
 
-Python — sodda sintaksisga ega, keng imkoniyatli dasturlash tili. U Data Analytics, Machine Learning, Artificial Intelligence va avtomatlashtirish sohalarida keng qo‘llaniladi.
+SQL — ma'lumotlar bazasidagi ma'lumotlarni yaratish, o‘qish, o‘zgartirish va boshqarish uchun ishlatiladigan so‘rovlar tili.
 
-Ushbu bo‘limda Python dasturlash tilini noldan o‘rganish va undan ma'lumotlarni tahlil qilishda foydalanish ko‘nikmalarini shakllantirish maqsad qilingan.
+### 2. O‘rganiladigan mavzular
 
-### O‘rganiladigan mavzular
+**SQL asoslari:**
+- SQL va ma'lumotlar bazasi tushunchasi
+- Database, Table, Row va Column
+- Ma'lumotlar turlari (Data Types)
+- Primary Key va Foreign Key
 
-**1. Python asoslari**
-- Python bilan tanishish va o‘rnatish
-- Variables (o‘zgaruvchilar)
-- Data Types (ma'lumot turlari)
-- Operators (operatorlar)
-- Input and Output
-- Conditional Statements (if, elif, else)
-- Loops (for, while)
+**Asosiy SQL buyruqlari:**
+- SELECT
+- FROM
+- WHERE
+- ORDER BY
+- GROUP BY
+- HAVING
+- DISTINCT
+- LIMIT
 
-**2. Python ma'lumot tuzilmalari**
-- Lists
-- Tuples
-- Dictionaries
-- Sets
-- Strings
+**Ma'lumotlar bilan ishlash:**
+- INSERT
+- UPDATE
+- DELETE
+- CREATE TABLE
+- ALTER TABLE
+- DROP TABLE
 
-**3. Funksiyalar va modullar**
-- Functions
-- Parameters and Return Values
-- Modules and Packages
-- Exception Handling
-- File Handling
+**Ma'lumotlarni tahlil qilish:**
+- Aggregate Functions: COUNT, SUM, AVG, MIN, MAX
+- JOIN: INNER, LEFT, RIGHT, FULL
+- Subqueries
+- Common Table Expressions (CTE)
+- CASE WHEN
+- Window Functions
 
-**4. Data Analytics uchun Python**
-- NumPy
-- Pandas
-- Data Cleaning
-- Data Manipulation
-- Data Analysis
-- Matplotlib
-- Seaborn
-- Jupyter Notebook
+### 3. Amaliy mashqlar
+Ushbu bo‘limda SQL so‘rovlari, ma'lumotlar bazasi bilan ishlash mashqlari va real biznes vaziyatlariga asoslangan tahliliy topshiriqlar joylashtiriladi.
 
-### Amaliy mashqlar
-- Oddiy Python dasturlarini yozish
-- Ro‘yxatlar va lug‘atlar bilan ishlash
-- Ma'lumotlarni o‘qish va qayta ishlash
-- CSV fayllar bilan ishlash
-- Pandas yordamida ma'lumotlarni tahlil qilish
-- Grafik va diagrammalar yaratish
-
-### Maqsad
-Python yordamida ma'lumotlarni yig‘ish, tozalash, qayta ishlash, tahlil qilish va vizualizatsiya qilish ko‘nikmalarini egallash.
+### 4. Maqsad
+Ma'lumotlar bazalaridan kerakli ma'lumotlarni mustaqil olish, ularni qayta ishlash, tahlil qilish va biznes qarorlarini qo‘llab-quvvatlaydigan xulosalar chiqarish ko‘nikmalarini rivojlantirish.
 
 ---
 
-## 🇷🇺 На русском языке
+## 🇷🇺 НА РУССКОМ ЯЗЫКЕ
 
-### О Python
+### 1. О проекте
+В данном разделе будут размещаться теоретические материалы, практические упражнения и самостоятельные проекты по SQL и работе с базами данных.
 
-Python — это универсальный язык программирования с простым синтаксисом, широко используемый в Data Analytics, Machine Learning, Artificial Intelligence и автоматизации.
+SQL (Structured Query Language) — язык запросов, используемый для создания, чтения, изменения и управления данными в базах данных.
 
-Цель данного раздела — изучить Python с нуля и научиться применять его для анализа данных.
+### 2. Изучаемые темы
 
-### Темы для изучения
+**Основы SQL:**
+- Понятие SQL и баз данных
+- Database, Table, Row и Column
+- Типы данных (Data Types)
+- Primary Key и Foreign Key
 
-**1. Основы Python**
-- Знакомство с Python и установка
-- Переменные
-- Типы данных
-- Операторы
-- Ввод и вывод данных
-- Условные конструкции (if, elif, else)
-- Циклы (for, while)
+**Основные SQL-команды:**
+- SELECT
+- FROM
+- WHERE
+- ORDER BY
+- GROUP BY
+- HAVING
+- DISTINCT
+- LIMIT
 
-**2. Структуры данных**
-- Lists
-- Tuples
-- Dictionaries
-- Sets
-- Strings
+**Работа с данными:**
+- INSERT
+- UPDATE
+- DELETE
+- CREATE TABLE
+- ALTER TABLE
+- DROP TABLE
 
-**3. Функции и модули**
-- Функции
-- Параметры и возвращаемые значения
-- Модули и пакеты
-- Обработка исключений
-- Работа с файлами
+**Анализ данных:**
+- Агрегатные функции: COUNT, SUM, AVG, MIN, MAX
+- JOIN: INNER, LEFT, RIGHT, FULL
+- Подзапросы (Subqueries)
+- Common Table Expressions (CTE)
+- CASE WHEN
+- Оконные функции (Window Functions)
 
-**4. Python для анализа данных**
-- NumPy
-- Pandas
-- Очистка данных
-- Обработка данных
-- Анализ данных
-- Matplotlib
-- Seaborn
-- Jupyter Notebook
+### 3. Практические задания
+В данном разделе будут размещаться SQL-запросы, упражнения по работе с базами данных и аналитические задачи на основе реальных бизнес-сценариев.
 
-### Практические задания
-- Написание простых программ на Python
-- Работа со списками и словарями
-- Чтение и обработка данных
-- Работа с CSV-файлами
-- Анализ данных с помощью Pandas
-- Создание графиков и диаграмм
-
-### Цель
-Освоить навыки сбора, очистки, обработки, анализа и визуализации данных с помощью Python.
+### 4. Цель
+Развитие навыков самостоятельного извлечения, обработки и анализа данных из баз данных, а также формирования аналитических выводов для поддержки бизнес-решений.
 
 ---
 
-## 🇬🇧 In English
+## 🇬🇧 IN ENGLISH
 
-### About Python
+### 1. About
+This section contains theoretical materials, practical exercises, and independent projects focused on SQL and database management.
 
-Python is a versatile programming language with simple syntax. It is widely used in Data Analytics, Machine Learning, Artificial Intelligence, and automation.
+SQL (Structured Query Language) is a query language used to create, retrieve, modify, and manage data in relational databases.
 
-The purpose of this section is to learn Python from scratch and develop practical skills for data analysis.
+### 2. Topics Covered
 
-### Topics to Learn
-
-**1. Python Fundamentals**
-- Introduction to Python and installation
-- Variables
+**SQL Fundamentals:**
+- Introduction to SQL and Databases
+- Database, Table, Row, and Column
 - Data Types
-- Operators
-- Input and Output
-- Conditional Statements (if, elif, else)
-- Loops (for, while)
+- Primary Key and Foreign Key
 
-**2. Python Data Structures**
-- Lists
-- Tuples
-- Dictionaries
-- Sets
-- Strings
+**Basic SQL Commands:**
+- SELECT
+- FROM
+- WHERE
+- ORDER BY
+- GROUP BY
+- HAVING
+- DISTINCT
+- LIMIT
 
-**3. Functions and Modules**
-- Functions
-- Parameters and Return Values
-- Modules and Packages
-- Exception Handling
-- File Handling
+**Data Manipulation:**
+- INSERT
+- UPDATE
+- DELETE
+- CREATE TABLE
+- ALTER TABLE
+- DROP TABLE
 
-**4. Python for Data Analytics**
-- NumPy
-- Pandas
-- Data Cleaning
-- Data Manipulation
-- Data Analysis
-- Matplotlib
-- Seaborn
-- Jupyter Notebook
+**Data Analysis:**
+- Aggregate Functions: COUNT, SUM, AVG, MIN, MAX
+- JOIN: INNER, LEFT, RIGHT, FULL
+- Subqueries
+- Common Table Expressions (CTE)
+- CASE WHEN
+- Window Functions
 
-### Practical Exercises
-- Writing basic Python programs
-- Working with lists and dictionaries
-- Reading and processing data
-- Working with CSV files
-- Analyzing data using Pandas
-- Creating charts and visualizations
+### 3. Practical Exercises
+This section will contain SQL queries, database exercises, and analytical tasks based on real-world business scenarios.
 
-### Goal
-To develop practical skills in collecting, cleaning, processing, analyzing, and visualizing data using Python.
+### 4. Goal
+To develop the ability to independently retrieve, manipulate, and analyze database information and generate meaningful insights to support business decisions.
+
+---
+
+*Learning by doing | Практика через обучение | Amaliyot orqali o‘rganish*
